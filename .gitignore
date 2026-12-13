@@ -1,0 +1,24 @@
+﻿# Virtual environments
+venv/
+.venv/
+
+# API keys and secrets
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code settings
+.vscode/
+
+# Backup files
+*_backup.py
+app_before_database.py
